@@ -9,7 +9,7 @@ An interactive portfolio site built around six geospatial analysis projects - sp
 | Project | Focus |
 |---|---|
 | [Sea Level Rise Impact Assessment, Miami Beach](https://nikhil0180.github.io/gis-portfolio/files/miami-sea-level-rise/miami-files.html) | 3D climate risk modeling - 9,469 buildings tagged by first year of NOAA-projected inundation |
-| [Pedestrian Park Accessibility, Chicago](https://nikhil0180.github.io/gis-portfolio/files/chicago-park-accessibility/chicago-files.html) | Network Analyst service areas vs. Euclidean buffers - straight-line methods overstate access by 59% |
+| [Pedestrian Park Accessibility, Chicago](https://nikhil0180.github.io/gis-portfolio/files/chicago-park-accessibility/chicago-files.html) | Network Analyst service areas vs. Euclidean buffers - straight-line methods overstate walking access |
 | [Urban Tree Canopy & Heat, New York City](https://nikhil0180.github.io/gis-portfolio/files/nyc-tree-canopy/nyc-files.html) | NDVI, land surface temperature, and spatial regression (OLS, spatial lag/error, GWR) |
 | [Park Accessibility & Spatial Equity, The Bronx](https://nikhil0180.github.io/gis-portfolio/files/bronx-park-accessibility/bronx-files.html) | Buffer analysis intersected with census tracts to surface an environmental justice gap |
 | [Land Pooling & Town Planning Schemes, Hyderabad](https://nikhil0180.github.io/gis-portfolio/files/land-pooling/land-pooling-files.html) | Multi-criteria site selection (DELPHI technique) for a land pooling development plan |
