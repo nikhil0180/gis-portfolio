@@ -329,7 +329,7 @@
                     </p>
 
                     <p class="text-gray-400 text-sm lg:text-base font-light leading-relaxed">
-                        That range shows up directly in the work itself: proving Chicago's park-access buffers overestimate real walking access by 59%, modeling Miami Beach's sea level rise building by building, and supporting government infrastructure planning across Tamil Nadu's Housing for All initiative.
+                        That range shows up directly in the work itself: showing that straight-line buffers overstate real walking access to Chicago's parks, modeling Miami Beach's sea level rise building by building, and supporting government infrastructure planning across Tamil Nadu's Housing for All initiative.
                     </p>
 
                     <p class="text-gray-400 text-sm lg:text-base font-light leading-relaxed">
@@ -937,15 +937,15 @@
                 category: "Spatial Network Modeling",
                 title: "Pedestrian Park Accessibility in Chicago",
                 locationName: "Chicago, Illinois, USA",
-                shortDescription: "Compared straight-line buffers against actual street-network walking distance for Chicago's parks. The buffers say 9.22% of the city has access. The network says 5.78%. That gap is roughly 94,000 people who look served on a map and are not.",
-                storyDescription: "At the University at Albany, modeled park accessibility for 2.7 million Chicago residents. Built a street network in ArcGIS Pro Network Analyst and ran 800m walking service areas from park entrances, then contrasted that against 400m and 800m Euclidean buffers. The 800m network coverage (5.78% of the city) matched the 400m straight-line buffer almost exactly \u2014 straight-line methods overstate real walking access by 59% and misclassify roughly 94,000 residents as served when they aren't.",
+                shortDescription: "Compared straight-line buffers against actual street-network walking distance for Chicago's parks. The straight-line method overstates how much of the city can really walk to a park within 800 m.",
+                storyDescription: "At the University at Albany, modeled walking access to parks across the city of Chicago. Built a street network in ArcGIS Pro Network Analyst and ran 800m walking service areas from park entrances, then contrasted that against 400m and 800m Euclidean buffers. The network service area is clearly smaller than the straight-line buffer at the same 800m distance, because people walk along streets, not in straight lines.",
                 problem: "Most park access studies just draw a circle around the park. The real question is how far that sits from how people actually walk there.",
                 action: "Built a street network in ArcGIS Pro Network Analyst, ran 800 m walking service areas from park entrances, and compared them against 400 m and 800 m straight-line buffers.",
-                outcome: "The 800 m network coverage (5.78% of the city) matched the 400 m buffer almost exactly, showing straight-line methods overstate access by 59% and misclassify roughly 94,000 residents.",
+                outcome: "At the same 800 m distance, the street-network service area is clearly smaller than the straight-line buffer. Buffers alone overstate walking access to parks.",
                 metrics: [
-                    { value: "5.78%", label: "real network coverage" },
-                    { value: "94,000", label: "residents misclassified" },
-                    { value: "59%", label: "buffers overestimate access" }
+                    { value: "800 m", label: "walking service area" },
+                    { value: "600+", label: "city parks" },
+                    { value: "2", label: "methods compared" }
                 ],
                 tools: ["ArcGIS Pro", "Network Analysis", "Service Area Modeling", "Geodatabase", "Cartography", "Python", "R"],
                 driveUrl: "",
@@ -963,7 +963,7 @@
                 previewImage: makePreview("Chicago Park Accessibility", "#1e3a8a", "#0f172a"),
                 slides: [
                     makeSlide("Chicago, Illinois", "Network vs. Euclidean park service areas", "#1e3a8a", "#0f172a", 0),
-                    makeSlide("Key finding", "94,000 residents misclassified by straight-line buffers", "#1d4ed8", "#111827", 1),
+                    makeSlide("Key finding", "Straight-line buffers overstate walking access", "#1d4ed8", "#111827", 1),
                     makeSlide("Toolchain", "ArcGIS Pro \u00b7 Network Analyst \u00b7 Spatial Statistics", "#0f172a", "#1e3a8a", 2)
                 ]
             },

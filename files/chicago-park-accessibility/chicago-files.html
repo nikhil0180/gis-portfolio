@@ -51,15 +51,13 @@
   <h2 class="section">Maps</h2>
   <div class="grid" id="grid"></div>
 
-  <h2 class="section">Documents</h2>
-  <div class="doclist" id="docs"></div>
 </main>
 <footer>Nikhil Bandla · GIS Professional &amp; Cartographer</footer>
 <script>
   const files = [
-    ["01-euclidean-buffer-map.jpg", "Euclidean buffer analysis: 400m and 800m straight-line buffers around Chicago's parks. 9.22% of the city falls within 800m."],
-    ["02-network-service-area-map.jpg", "Network service area analysis: 800m walking distance to parks along the actual street network. Only 5.78% of the city is covered."],
-    ["03-comparison-map.jpg", "Comparison overlay: Euclidean buffer vs. network-based accessibility. Buffers overestimate access by 59%."]
+    ["01-euclidean-buffer-map.jpg", "Euclidean buffer analysis: 400m and 800m straight-line buffers around Chicago's parks."],
+    ["02-network-service-area-map.jpg", "Network service area analysis: 800m walking distance to parks along the actual street network."],
+    ["03-comparison-map.jpg", "Comparison overlay: Euclidean buffer vs. network-based accessibility. Straight-line buffers overstate walking access."]
   ];
   document.getElementById('grid').innerHTML = files.map(([f,c]) => `
     <figure>
@@ -68,17 +66,6 @@
         <figcaption>${c}</figcaption>
       </a>
     </figure>`).join('');
-
-  const docIcon = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6"/></svg>`;
-  const docs = [
-    ["chicago-project-report.pdf", "Full Project Report", "Abstract, methods, results, discussion and references"],
-    ["chicago-presentation.pdf", "Presentation Deck", "Slide summary of methodology, findings and recommendations"]
-  ];
-  document.getElementById('docs').innerHTML = docs.map(([f,name,desc]) => `
-    <a class="doc" href="${f}" target="_blank" rel="noopener">
-      <span class="ic">${docIcon}</span>
-      <span class="meta"><p class="name">${name}</p><p class="desc">${desc}</p></span>
-    </a>`).join('');
 </script>
 </body>
 </html>
